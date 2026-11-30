@@ -1385,7 +1385,7 @@
 						},
 						{
 							"__identifier": "SpawnPoint",
-							"__grid": [69,24],
+							"__grid": [0,24],
 							"__pivot": [0,0],
 							"__tags": [],
 							"__tile": null,
@@ -1394,9 +1394,9 @@
 							"width": 16,
 							"height": 16,
 							"defUid": 4,
-							"px": [552,192],
+							"px": [0,192],
 							"fieldInstances": [],
-							"__worldX": 952,
+							"__worldX": 400,
 							"__worldY": 192
 						},
 						{
@@ -13054,7 +13054,7 @@
 			"__neighbours": []
 		},
 		{
-			"identifier": "Level_1",
+			"identifier": "Level_6",
 			"iid": "7a914780-bde0-11f1-b4ed-4f44fb23852d",
 			"uid": 31,
 			"worldX": -544,
@@ -13070,7 +13070,7 @@
 			"bgPivotX": 0.5,
 			"bgPivotY": 0.5,
 			"__smartColor": "#ADADB5",
-			"__bgPos": { "topLeftPx": [0,0], "scale": [1.525,1.525], "cropRect": [0,28.68852459016393,320,122.62295081967214] },
+			"__bgPos": { "topLeftPx": [0,0], "scale": [1,1], "cropRect": [0,0,488,187] },
 			"externalRelPath": null,
 			"fieldInstances": [],
 			"layerInstances": [
@@ -13168,19 +13168,19 @@
 					"entityInstances": [
 						{
 							"__identifier": "GoalArea",
-							"__grid": [51,8],
+							"__grid": [51,5],
 							"__pivot": [0,0],
 							"__tags": [],
 							"__tile": null,
 							"__smartColor": "#EAD4AA",
 							"iid": "5a313ed0-bde0-11f1-b4ed-6ff9002b83aa",
 							"width": 80,
-							"height": 32,
+							"height": 56,
 							"defUid": 10,
-							"px": [408,64],
+							"px": [408,40],
 							"fieldInstances": [],
 							"__worldX": -136,
-							"__worldY": 64
+							"__worldY": 40
 						},
 						{
 							"__identifier": "GoalFlag",

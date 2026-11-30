@@ -238,7 +238,7 @@ if (collisionLayer && collisionLayer.intGridCsv) {
         switches: switches.length ? switches : undefined,
         tiles,
         tilesets: { [tilesetKey]: "/assets/tilesets/AllTiles.png" },
-        background: targetLevel.bgRelPath ? targetLevel.bgRelPath.replace("../../../../server/public", "") : undefined,
+        background: targetLevel.bgRelPath ? targetLevel.bgRelPath.replace("../../../../public", "") : undefined,
         groundY,
         spawnPoint(index: number) {
             const spawn = spawns[index % spawns.length] ?? { x: 0, y: 0 };

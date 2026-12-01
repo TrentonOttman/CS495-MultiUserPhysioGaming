@@ -38,6 +38,7 @@ Group communication is done by text message, Teams, Discord, and in-person.
 **Recipient:** Dr. Crawford has informed us our hand-off will be directed to Simeon Herrod & Daniel Zheng following the conclusion of this semester. Our team has met with these two students and informed them of current progress and future plans. They have been added to this repository.
 
 Durable documentation intended for users, sponsors, future developers, deployers, and maintainers lives under [`docs/`](docs/):
+- [Final Demo Video](https://bama365-my.sharepoint.com/:v:/g/personal/zaahmed_crimson_ua_edu/IQChKP4gpxByRbGoqHylZm5bASne-Pb1y_t_Vkm2GvJ2VqU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=R0RxaO)
 - [Development Guide](docs/development-guide/)
 - [User Guide](docs/user-guide/)
 - [Deployment Guide](docs/deployment-guide/)

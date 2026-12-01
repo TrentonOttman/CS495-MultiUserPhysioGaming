@@ -23,15 +23,15 @@
          - Level 3
          - Level 4
          - Level 5
-3.  [**FAQ & Troubleshooting**](#3-faq--troubleshooting)
+3.  [**FAQ & Simple Troubleshooting**](#3-faq--simple-troubleshooting)
 
   
 ## 1. Getting Started
-This user guide walks through the features a user will interact with after deploying PhysioGaming. This includes the lobby features present in the website, the gameplay features of Physio Park, and how to use the Ganglion EMG sensor as part of the gameplay. The primary users will be teachers who are hosting the game for their students for educational use and personal users who play the game for recreation.
+This user guide walks through the features a user will interact with after deploying PhysioGaming. This includes the lobby features present in the website, the gameplay features of Physio Park, and how to use the Ganglion EMG sensor as part of the gameplay. The primary users will be teachers who are hosting the game for their students for educational use and personal users who play the game for recreation. It is necessary to have a laptop with a connection to the internet. A Ganglion sensor is not strictly necessary, but it is Bluetooth-compatible.
 
 
 ## 2. Feature Walkthrough
-This section is split into two primary sections. The first will discuss the user interface, the lobbies, and user roles & permissions. The second will discuss the gameplay itself.
+This section is split into two primary subsections. The first will discuss the user interface, the lobbies, and user roles & permissions. The second will discuss the gameplay itself.
 
 
 ### Lobby Features
@@ -75,7 +75,7 @@ The second primary role is that of the participant. The Sensor Status container 
 
 #### Controls
 
-There are two types of controls for the gameplay: Keyboard and the Ganglion sensor. Keyboard is necessary for all the gameplay, while the sensor is not necessary for any of the gameplay.
+There are two types of controls for the gameplay: Keyboard and the Ganglion sensor. Keyboard is necessary for all of the gameplay, while the sensor is not necessary for any of the gameplay.
 
 Keyboard: 
 - Move left: A _and/or_ ← (left arrow key)
@@ -91,14 +91,10 @@ Sensor Setup:
 
 #### Level Walkthroughs
 
-
-
 Synopsis:
 The alien characters (players) are fleeing a facility out back into the wild. Their goal is to return to their spaceship by journeying through the five levels. They will traverse through the facility's leftover conveyers, switches, crates, and lava traps throughout nature to go home with the power of teamwork. 
 
-Note: Goalflags are omitted from path screenshots for each level.
-
----
+Note: Goalflags are omitted from path screenshots for each level displayed here. This is a summary of each level. For a full playthrough of the game, view a final demo video here: [Final Demo Video](https://bama365-my.sharepoint.com/:v:/g/personal/zaahmed_crimson_ua_edu/IQChKP4gpxByRbGoqHylZm5bASne-Pb1y_t_Vkm2GvJ2VqU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=R0RxaO)
 
 ##### Level 1:
 
@@ -171,13 +167,13 @@ The Level 3 Path that the players need to take is seen below. The blue and green
 <img width="424" height="612" alt="image" src="https://github.com/user-attachments/assets/ce55db7a-1748-4984-bfd5-8c43b8704f5e" />
 
 
-## 3. FAQ & Troubleshooting
+## 3. FAQ & Simple Troubleshooting
 
 - Failures: Dying to lava on the ground is a common failure. This simply resets the player character back to the starting point.
-- Sensor Disconnects:
-- Rejoins:
-- Landing page not loading:
-- For more FAQs, see: 
+- Sensor Disconnects: If the sensor disconnects, turns off, or has an error, try reconnecting it from scratch.
+- Rejoins: If a player is disconnected from the lobby while there are still at least two players in the lobby, they have a small window of time (roughly one minute) to click the prompt and rejoin their lobby.
+- Landing page not loading: Do a hard refresh with Ctrl+Shift+R.
+- For more FAQs, see: [Handoff FAQ](../../docs/faq/)
 
 
 

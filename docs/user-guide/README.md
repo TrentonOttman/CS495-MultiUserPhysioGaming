@@ -173,6 +173,7 @@ The Level 3 Path that the players need to take is seen below. The blue and green
 ## 3. FAQ & Simple Troubleshooting
 
 - Failures: Dying to lava on the ground is a common failure. This simply resets the player character back to the starting point.
+- Trailing players/Slightly offset collision: This is most noticeable in the final upwards elevator. Don't fret as this is a mild issue that shouldn't effect much else. Same reasoning applies to slightly trailing characters and if they seemingly float a few pixels off the corner of the ledge. This is because the hitboxes are very blocky and don't particularly accommodate organic figures. However, this shouldn't negatively affect gameplay. 
 - Sensor Disconnects: If the sensor disconnects, turns off, or has an error, try reconnecting it from scratch.
 - Rejoins: If a player is disconnected from the lobby while there are still at least two players in the lobby, they have a small window of time (roughly less than a minute) to click the prompt and rejoin their lobby.
   

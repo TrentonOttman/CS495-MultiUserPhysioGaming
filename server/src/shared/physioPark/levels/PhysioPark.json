@@ -5168,18 +5168,18 @@
 						},
 						{
 							"__identifier": "SpawnPoint",
-							"__grid": [0,119],
+							"__grid": [1,119],
 							"__pivot": [0,0],
 							"__tags": [],
 							"__tile": null,
 							"__smartColor": "#63C74D",
-							"iid": "5de23270-e4f0-11f1-83e8-4756aa4581b0",
+							"iid": "d090a8f0-e4f0-11f1-83e8-1b80fb675785",
 							"width": 16,
 							"height": 16,
 							"defUid": 4,
-							"px": [0,952],
+							"px": [8,952],
 							"fieldInstances": [],
-							"__worldX": 1768,
+							"__worldX": 1776,
 							"__worldY": 224
 						}
 					]

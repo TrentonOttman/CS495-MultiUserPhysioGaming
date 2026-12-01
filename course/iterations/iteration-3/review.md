@@ -22,7 +22,8 @@
 - Client-side prediction completed
 
 # Incomplete / Blocked / Carried Forward
-- Carried forward Pong as simple proof of concept
+- Carried forward Pong as simple proof of concept but should probably be archived/fixed
+- Mild desync issue found at very end with upwards moving platform collision mismatch
 
 # Added During Iteration
 - Physio Parks Levels 1-5 (All revamped or new)

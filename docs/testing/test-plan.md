@@ -8,7 +8,7 @@ What is covered:
 
 - **Automated (server and shared code):** lobby creation, configuration, join codes, starting games, disconnect/reconnect handling, Physio Park room physics, the goal quorum with dropped players, shared input rules, client-side prediction, and name tag labels.
 - **Build check (browser code):** the client is type-checked and built, but it has no automated tests. Browser behavior is covered by the manual test cases below.
-- **Manual:** multiplayer play-testing in the browser, the EMG sensor, level completion and transitions (levels 1 to 3), Level 2's button and crate, Level 3's switches and moving platforms, and client-side prediction under network lag.
+- **Manual:** multiplayer play-testing in the browser, the EMG sensor, level completion and transitions (levels 1 to 5), Level 2's button and crate, Level 3's switches and moving platforms, and client-side prediction under network lag.
 
 ## Test Environment Setup
 
@@ -176,12 +176,13 @@ Start the game with `npm run dev` and open the printed address. To simulate seve
 | M-04 | Stacking | Jump onto the other player's head, then have them walk. | Rider stays on top and is carried along |
 | M-05 | Name tags | Look at both windows. | Each player's name is above their character; your own name is bold; names don't overlap when standing together |
 | M-06 | Lava death and respawn | Walk into the lava. | Death animation plays, the player respawns at their spawn point about half a second later, and their death count on the stat board goes up by 1 |
-| M-07 | Level transition | Get every player to the goal flag on levels 1 and 2. | Level completes only when everyone is at the goal; every player plays the celebration animation, then the next level loads for everyone, ending on level 3 |
+| M-07 | Level transition | Get every player to the goal flag on each level. | Level completes only when everyone is at the goal; every player plays the celebration animation, then the next level loads for everyone, through all 5 levels |
 | M-08 | Level 2 button and crate | Stand on the button. | Button presses down and the crate drops |
 | M-09 | Disconnect and rejoin | Close one window mid-game, then rejoin from the page. | Name fades while disconnected; player returns to the same game |
 | M-10 | EMG sensor jump | Click **Connect** in the sensor panel and pair the sensor over Bluetooth. Adjust the sensitivity slider. Flex. | Sensor status shows connected; flexing makes the player jump |
 | M-11 | Client-side prediction under lag | Run the lag proxy (below) and play through it, then repeat with `?prediction=off` at the end of the address. | With prediction, movement responds immediately; without it, there is a noticeable delay |
 | M-12 | Level 3 switches and moving platforms | On level 3, have each player jump up into the switch matching their color (hit it from underneath). | Only the matching player can trigger each switch; its platform starts moving and players can ride it |
+| M-13 | Levels 4 and 5 | Play through levels 4 and 5 with at least 2 players, then try the edges of each level. | Every level can be completed; players can't fall or walk out of the level bounds |
 
 ### Simulating network lag (M-11)
 

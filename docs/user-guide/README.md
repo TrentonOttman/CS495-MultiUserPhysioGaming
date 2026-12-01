@@ -49,7 +49,7 @@ The details for how to arrange the electrode patches are listed later in this gu
 
 [insert image]
 
-Once the sensor is properly paired, you can hit the small arrow next to the blue button saying "Disconnect" to see a graph and numerical value of the sensor readings. This is visible at any time, even when the sensor is disconnected. However, if the sensor is not connected, it is not reading anything. Thus, the graph will stay at a flat zero.
+Once the sensor is properly paired, you can hit the small arrow next to the blue button saying "Disconnect" to see a graph and numerical value of the sensor readings. This is visible at any time, even when the sensor is disconnected. However, if the sensor is not connected, it is not reading anything. Thus, the graph will stay at a flat zero. Also, you can adjust the sensor's sensitivity using the slider. A senstivity of 100 (maximum) will always have the character jumping.
 
 [insert image[
 

@@ -10,10 +10,12 @@
   
 # PROBLEM
 - Sensor could use a bit more tuning
+- Players trailing behind actual position, upwards moving elevator having some mild collision issues could be fixed in the future
   
 # CHANGE
 - Maybe fine-tune the sensor a bit more
 - Potentially archive and/or fix pong
+- Potentially fix the de-sync from client-side prediction (trailing players, upwards finicky collision)
 
 # ACTIONS
 - GitHub actions were set up

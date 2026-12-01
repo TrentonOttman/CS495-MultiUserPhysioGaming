@@ -1,6 +1,6 @@
-#Iteration 1 Retrospective
+# Iteration 3 Retrospective
 
-#KEEP
+# KEEP
 - Multiplayer Colyseus
 - Phaser Framework
 - PhysioPark Levels 1-5
@@ -8,17 +8,17 @@
 - New Tilesets
 - Client-Side Prediction
   
-#PROBLEM
+# PROBLEM
 - Sensor could use a bit more tuning
   
-#CHANGE
+# CHANGE
 - Maybe fine-tune the sensor a bit more
 - Potentially archive and/or fix pong
 
-#ACTIONS
+# ACTIONS
 - GitHub actions were set up
 
-#Follow-up from Previous Retrospective
+# Follow-up from Previous Retrospective
 - Updated levels to be using LDTK JSON & Fully parsed them
 - Let go of increasing maximum player count
 - Fine-tuned sensor with integral

@@ -67,3 +67,6 @@ Currently, no testing procedure has been set up beyond running _npm test_ and ma
 - `iteration-1-submission`
 - `iteration-2-submission`
 - `iteration-3-submission`
+
+## Known Limitations and Future Work
+Current project limitations are documented under the [`PROBLEM`](course/iterations/iteration-3/retrospective.md#problem) heading of the [Sprint 3 Retrospective](course/iterations/iteration-3/retrospective.md), while planned future work is listed under [`CHANGE`](course/iterations/iteration-3/retrospective.md#change).

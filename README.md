@@ -1,30 +1,32 @@
 # **CS 495 - Multi-User Physiological Computing**
 
-This repository represents a semester long project for CS 495 at The University of Alabama. The repository is forked from a previous semester's work. The original README can be found in [the archive](archive/flyworld/README.md).
+This repository represents a semester long project for CS 495 at The University of Alabama during Fall 2026. The repository is forked from a previous semester's work. The original README can be found in [the archive](archive/flyworld/README.md).
 
 **Project team members:** Trenton Ottman, Zara Ahmed, James Adler, Ansel Stinnett, and Jackson Wallace.
 
 **Project stakeholder:** Dr. Chris S. Crawford
 
-## Project Goal
+## Project Goal 
 
-The goal of this project is to develop a web-based, real-time multiplayer game controlled by physiological input devices. The game takes heavy inspiration from the existing Pico Park, and our version is called PhysioPark. We aim to have a full set of levels at the end of the semester. The game is designed to provide an engaging and accessible experience that allows K-12 students to participate with minimal technical or gameplay experience.
+The goal of this project is to develop a web-based, real-time multiplayer game controlled by physiological input devices. The game takes heavy inspiration from the existing Pico Park, and our version is called Physio Park. We have accomplished our aim to have a full set of five levels at the end of the semester. The game is designed to provide an engaging and accessible experience that allows K-12 students to participate with minimal technical or gameplay experience. 
 
-## Project Status
+## Project Status & Delivery
 
 Previous work has established a single-player experience using a physiological input device. This project extends that work by developing a real-time multiplayer experience capable of supporting multiple physiological input devices simultaneously.
 
-The project is currently in the fine-tuning phase after the creation of two levels utilizing the Phaser Typescript framework. Documentation has been completed regarding the game design, technical architecture, and technologies required to support the multiplayer experience. It is possible to create both public and private lobbies with a controlled maximum player amount. Local testing can be done using localhost:5173, but this project is also deployed on Google Cloud.
+The project involves five levels utilizing the Phaser Typescript framework. Documentation has been completed regarding the game design, technical architecture, and technologies required to support the multiplayer experience. It is possible to create both public and private lobbies with a controlled maximum player amount. Local testing can be done using localhost:5173, but this project is also deployed on Google Cloud. The main game is Physio Park which hosts 2-8 players. The levels were made with LDTK and parsed for quick testing and edits.
+
+It is teamwork-based co-op game. It involves timed movements, platforming, moving surface toggles, and player interaction through stacking. It is currently hosted on [Google Cloud](https://cs495-multiuserphysiogaming-iteration1-231223644907.us-central1.run.app/).
 
 ## Major Features
 
 Known major features of the finished project currently include:
 - **Browser-based:** The game can be played directly in a web browser.
-- **Multiplayer:** Supports 2–12 players using physiological input devices simultaneously.
+- **Multiplayer:** Supports 2–8 players using physiological input devices simultaneously.
 - **Physiological input:** Uses forearm muscle activity as the primary gameplay input.
 - **Real-time interaction:** Supports real-time communication and interaction between players.
 - **Classroom accessibility:** Designed to be approachable and engaging for K-12 students in a classroom environment.
-- **Two levels:** Utilizes simple platforming and cooperative puzzle-solving for a minimum of two players.
+- **Five levels:** Utilizes simple platforming and cooperative puzzle-solving for a minimum of two players up too 8 players.
 - **Lobby Creation:** Supports public and private lobbies with default & user-entered display names.
 
 ## Project Management

@@ -27,7 +27,7 @@
 
   
 ## 1. Getting Started
-This user guide walks through the features a user will interact with after deploying PhysioGaming. This includes the lobby features present in the website, the gameplay features of Physio Park, and how to use the Ganglion EMG sensor as part of the gameplay. The primary users will be teachers who are hosting the game for their students for educational use and personal users who play the game for recreation. It is necessary to have a laptop with a connection to the internet. A Ganglion sensor is not strictly necessary, but it is Bluetooth-compatible.
+This user guide walks through the features a user will interact with after deploying PhysioGaming. This includes the lobby features present in the website, the gameplay features of Physio Park, and how to use the Ganglion EMG sensor as part of the gameplay. The primary users will be teachers who are hosting the game for their students for educational use and personal users who play the game for recreation. It is necessary to have a laptop with a connection to the internet. A Ganglion sensor is not strictly necessary, but it is compatible for the gameplay via Bluetooth. Our current deployed link is as follows: [CS495PhysioGaming](https://cs495-multiuserphysiogaming-iteration1-231223644907.us-central1.run.app/).
 
 
 ## 2. Feature Walkthrough
@@ -47,11 +47,11 @@ Next, you will see four main areas of content. The topmost area is the Sensor St
 
 The details for how to arrange the electrode patches are listed later in this guide, but this section details how to connect the sensor itself. First, ensure that your sensor is on. Then, hit the blue "Connect" button. This should prompt a Bluetooth-pairing popup in your browser. Select the sensor and hit "Pair".
 
-[insert image]
+<img width="635" height="386" alt="image" src="https://github.com/user-attachments/assets/27e1dc9d-d387-4ec0-8be9-8f101ed89c8d" />
 
-Once the sensor is properly paired, you can hit the small arrow next to the blue button saying "Disconnect" to see a graph and numerical value of the sensor readings. This is visible at any time, even when the sensor is disconnected. However, if the sensor is not connected, it is not reading anything. Thus, the graph will stay at a flat zero. Also, you can adjust the sensor's sensitivity using the slider. A senstivity of 100 (maximum) will always have the character jumping.
+Once the sensor is properly paired, you can hit the small arrow next to the button saying "Disconnect" to see a graph and numerical value of the sensor readings. This is visible at any time, even when the sensor is disconnected. However, if the sensor is not connected, it is not reading anything. Thus, the graph will stay at a flat zero. Also, you can adjust the sensor's sensitivity using the slider. A senstivity of 100 (maximum) will always have the character jumping.
 
-[insert image[
+<img width="320" height="130" alt="image" src="https://github.com/user-attachments/assets/dcc8ac73-7b2b-455f-87d3-b0284e7a0c7a" />
 
 The next section(s) involve creating a lobby. A lobby name is required for its creation. Then, select the preferred game. Pong has a max player count of two while Physio Park has a max player count of 8. Then, select the visibility of the lobby. If "Public" is selected, the lobby will populate in the leftmost container for any player to join an open session without a code. If "Private" is selected, players will need a specific join code to participate in the lobby. 
 
@@ -81,7 +81,10 @@ Keyboard:
 - Move left: A _and/or_ ← (left arrow key)
 - Move right: D _and/or_ → (right arrow key)
 - Jump: W _and/or_ ↑ (up arrow key)
-- Death Leaderboard: Tab
+- Death Leaderboard: Tab (Visible below)
+ 
+  <img width="320" height="196" alt="image" src="https://github.com/user-attachments/assets/73b65cd8-175f-4353-bd7f-86d4de26f083" />
+
 
 Sensor Setup:
 - Jump: Clench your wrist/Tense the forearm muscles.
@@ -171,7 +174,10 @@ The Level 3 Path that the players need to take is seen below. The blue and green
 
 - Failures: Dying to lava on the ground is a common failure. This simply resets the player character back to the starting point.
 - Sensor Disconnects: If the sensor disconnects, turns off, or has an error, try reconnecting it from scratch.
-- Rejoins: If a player is disconnected from the lobby while there are still at least two players in the lobby, they have a small window of time (roughly one minute) to click the prompt and rejoin their lobby.
+- Rejoins: If a player is disconnected from the lobby while there are still at least two players in the lobby, they have a small window of time (roughly less than a minute) to click the prompt and rejoin their lobby.
+  
+  <img width="268" height="242" alt="image" src="https://github.com/user-attachments/assets/f6a5db95-b4bc-4a69-bb83-3f0cd9059aa0" />
+
 - Landing page not loading: Do a hard refresh with Ctrl+Shift+R.
 - For more FAQs, see: [Handoff FAQ](../../docs/faq/)
 

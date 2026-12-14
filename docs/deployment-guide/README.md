@@ -1,4 +1,4 @@
-# PhysioGaming Deployment Guide
+# PhysioGaming Deployment Guide by Trenton Ottman
 
 This guide deploys the combined PhysioGaming web client and Colyseus multiplayer server to Google Cloud Run. It is written for a new maintainer deploying from a fresh Google Cloud project. The original deployment URL is provided as a reference, but its project and credentials are owned separately.
 

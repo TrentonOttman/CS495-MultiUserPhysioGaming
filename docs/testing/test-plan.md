@@ -1,5 +1,7 @@
 # Testing Plan — Physio Park
 
+**Author:** Ansel Stinnett
+
 ## Scope & Objectives
 
 Verify the multiplayer lobby, the Physio Park game room, the shared platformer physics, client-side prediction, and player name tags, so changes can be merged without breaking existing gameplay.

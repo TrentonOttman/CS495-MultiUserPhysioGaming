@@ -1,4 +1,5 @@
 # Development Guide
+By James Adler
 
 ## Project Overview
 

@@ -1,5 +1,5 @@
 # User Guide
-
+By Zara Ahmed
 
 ## Index
 1. [**Getting Started**](#1-getting-started)
